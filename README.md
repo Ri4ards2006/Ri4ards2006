@@ -54,11 +54,21 @@
 * **[ESP-Relay-Host](https://github.com/Ri4ards2006/ESP-Relay-Host)** · **[esp32-inmp441-mic](https://github.com/Ri4ards2006/esp32-inmp441-mic)** · **[Weather_Station2.0](https://github.com/Ri4ards2006/Weather_Station2.0)** · **[Rainyguard](https://github.com/Ri4ards2006/Rainyguard)** — ESP32 hardware & PCB projects (ATX watchdog, dual-MEMS I2S audio, modular weather & storm defense). `C++` `ESP32` `KiCad`
 * **[assembly-and-c-embedded](https://github.com/Ri4ards2006/assembly-and-c-embedded)** · **[Traffic-Light](https://github.com/Ri4ards2006/Traffic-Light)** · **[Analog-Digital-Clock](https://github.com/Ri4ards2006/Analog-Digital-Clock)** — Low-level AVR/STM32 projects with modern zero-heap **Goose** & **Safe Rust** rewrites and benchmarks. `C` `Assembly` `Goose` `Rust`
 
-### 🖥️ Systems, Tooling & Infrastructure
+### 🖥️ Systems, Tooling & Interactive TUI Labs
+* **[homelab-fleet-probe](https://github.com/Ri4ards2006/homelab-fleet-probe)** — Zero-dependency Rust concurrent Homelab/RF/Gitea health probe, Prometheus exporter, Grafana dashboard & K3s `ServiceMonitor`. `Rust` `Prometheus` `k3s`
+* **[trit-puzzle](https://github.com/Ri4ards2006/trit-puzzle)** · **[signal-hunter](https://github.com/Ri4ards2006/signal-hunter)** — Interactive Rust TUI/CLI engineering games built on TRICH-1 9-Trit ALU & `RF-Vector-Sweeper` S11 RLC physics. `Rust` `ratatui` `RF`
 * **[GO-CORE-LAB](https://github.com/Ri4ards2006/GO-CORE-LAB)** — Modular Go framework for binary analysis, network orchestration, and hardware-software integration. `Go` `Systems`
 * **[Interactive_Server_Rack_Configurator](https://github.com/Ri4ards2006/Interactive_Server_Rack_Configurator)** — Web-based 19-inch server rack planner with thermal and power budget modeling. `TypeScript` `Web`
 * **[full-stack-cluster](https://github.com/Ri4ards2006/full-stack-cluster)** — Bare-metal & containerized Homelab/k3s infrastructure, service meshes, and GitOps setups. `k3s` `Docker` `Linux`
 * **[Ticket_System_App](https://github.com/Ri4ards2006/Ticket_System_App)** — Lightweight ticketing platform combining Python/Flask + PostgreSQL with a zero-dependency Rust REST & Prometheus engine. `Rust` `Python` `PostgreSQL`
+
+---
+
+## 🗺️ Engineering Roadmap (Live)
+- [x] **TRICH-1 Base-3 Stack**: Lean 4 + SymbiYosys + $3^{19}$ BIST verified adder (`trich1-verified-adder`), 2B1T SPI streamer (`trich-spi-orchestrator`), FLX3 TCP bootloader (`flux-ternary-bootloader`), and Goose 9-trit ALU port (`Ternary-trich-@feat/goose-port`, exhaustively verified 27/27 full-adder truth table).
+- [x] **RF & DSP Toolchain**: Bit-exact Rust Q1.7/Q1.15 LoRa CSS Golden Model vs. Verilog RTL for **SF7** (`LoRA-RF-Demod-Lab-@feat/rust-port`; SF8–SF12 golden model only), Go/Goose `RF-Vector-Sweeper`, `flipper-subghz-demux`.
+- [x] **Homelab Fleet Observability**: `homelab-fleet-probe` + K3s `ServiceMonitor` + Grafana dashboard JSON (`feat/k3s-observability`).
+- [ ] **Hardware Bring-Up**: Flash `Weather_Station2.0` (`no_std` host-verified core on `feat/rust-port`, ESP32 flash pending hardware) & `Traffic-Light` (Typestate FSM + `ratatui` TUI on `feat/rust-port`, `avr-hal` pending `avr-gcc`); extend LoRA RTL beyond SF7.
 
 ---
 

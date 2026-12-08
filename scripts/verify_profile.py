@@ -10,8 +10,8 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from typing import Iterable
 
-EN_SWITCHER = "English | [简体中文](README.zh-CN.md)"
-ZH_SWITCHER = "[English](README.md) | 简体中文"
+EN_SWITCHER_MARKERS = ("./README.zh-CN.md", "Docs-English-2ea44f")
+ZH_SWITCHER_MARKERS = ("./README.md", "文档-简体中文-2ea44f")
 
 MD_LINK_RE = re.compile(r"!?\[[^\]]*\]\(([^)\s]+)(?:\s+[\"'][^\"']*[\"'])?\)")
 HTML_ATTR_RE = re.compile(r"""(?:src|href)\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
@@ -69,16 +69,16 @@ def check_language_switchers(repo_root: pathlib.Path) -> list[str]:
     if not en_path.exists():
         errors.append("Missing README.md")
     else:
-        first_lines = "\n".join(en_path.read_text(encoding="utf-8").splitlines()[:5])
-        if EN_SWITCHER not in first_lines:
-            errors.append(f"README.md is missing top language switcher: {EN_SWITCHER}")
+        head = "\n".join(en_path.read_text(encoding="utf-8").splitlines()[:35])
+        if not all(m in head for m in EN_SWITCHER_MARKERS):
+            errors.append("README.md is missing top bilingual badge switcher")
 
     if not zh_path.exists():
         errors.append("Missing README.zh-CN.md")
     else:
-        first_lines = "\n".join(zh_path.read_text(encoding="utf-8").splitlines()[:5])
-        if ZH_SWITCHER not in first_lines:
-            errors.append(f"README.zh-CN.md is missing top language switcher: {ZH_SWITCHER}")
+        head = "\n".join(zh_path.read_text(encoding="utf-8").splitlines()[:35])
+        if not all(m in head for m in ZH_SWITCHER_MARKERS):
+            errors.append("README.zh-CN.md is missing top bilingual badge switcher")
 
     return errors
 

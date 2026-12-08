@@ -22,12 +22,12 @@ class TestVerifyProfile(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             (root / "README.md").write_text(
-                f"{verify_profile.EN_SWITCHER}\n\n"
+                '<a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/Docs-English-2ea44f" /></a>\n\n'
                 '<img src="images/home_lab.jpg" alt="Lab" />\n',
                 encoding="utf-8",
             )
             (root / "README.zh-CN.md").write_text(
-                f"{verify_profile.ZH_SWITCHER}\n",
+                '<a href="./README.md"><img src="https://img.shields.io/badge/文档-简体中文-2ea44f" /></a>\n',
                 encoding="utf-8",
             )
             svg_dir = root / "profile-3d-contrib"

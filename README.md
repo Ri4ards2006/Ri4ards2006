@@ -1,3 +1,5 @@
+English | [简体中文](README.zh-CN.md)
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,30&height=200&section=header&text=RICHARD%20ZUIKOV&fontSize=70&fontColor=ffffff&theme=dark&desc=Embedded%20Systems%20%7C%20Ternary%20Computing%20%7C%20RF%20%26%20Systems%20Architecture&descSize=17&descAlignY=75" width="100%" />
 
@@ -113,13 +115,11 @@
 <table border="0">
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="images/home_lab.jpg" width="100%" alt="19&quot; Server Rack &amp; Homelab" />
-      <br/><b>19" Server Rack & Homelab</b>
+      <b>🖥️ 19" Server Rack & Homelab</b>
       <br/><sub>Self-Hosted Infrastructure · Cisco Switching · Ugreen NAS · k3s · Gitea & Prometheus</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="images/soldering_setup.jpg" width="100%" alt="Hardware &amp; Electronics Lab" />
-      <br/><b>Hardware & Electronics Lab</b>
+      <b>🔧 Hardware & Electronics Lab</b>
       <br/><sub>Electronics Workbench · Rigol DSO · SMD/THT Soldering · RF & Signal Analysis</sub>
     </td>
   </tr>

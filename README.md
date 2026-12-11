@@ -1,127 +1,82 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,30&height=200&section=header&text=RICHARD%20ZUIKOV&fontSize=72&fontColor=ffffff&theme=dark&desc=Systems%20Engineer%20%7C%20Hardware%20Hacker%20%7C%20EE%20Enthusiast&descSize=18&descAlignY=75" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,30&height=180&section=header&text=RICHARD%20ZUIKOV&fontSize=64&fontColor=ffffff&theme=dark&desc=Systems%20%26%20Hardware%20Engineer%20%7C%20Embedded%20%C2%B7%20FPGA%20%C2%B7%20Linux%20Infra&descSize=16&descAlignY=75" width="100%" alt="Richard Zuikov Header" />
 
-<br/> 
+  <br/>
 
-### 🔩 Hardware & Systems Engineer · Embedded Systems & IoT · Reverse Engineering
-> *Building things at the intersection of software, silicon, and solder.*
+  **Systems & Hardware Engineer** building across embedded silicon, Linux kernel/networking tools, and self-hosted infrastructure — going deeper into electrical engineering and systems architecture.
 
-<br/>
+  <br/>
 
-[![Website](https://img.shields.io/badge/WEBSITE-00979D?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://richardzuikov.com)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ri4ards2006)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mr_ri4i)
+  [![Portfolio](https://img.shields.io/badge/richardzuikov.com-00979D?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://richardzuikov.com)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@richardzuikov.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richard-zuikov-526745343)
+  [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/Ri4ards2006)
+</div>
 
+<div align="center">
+  <a href="./README.md">
+    <img src="https://img.shields.io/badge/Docs-English-2ea44f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="English Documentation">
+  </a>
+  <a href="./README.zh-CN.md">
+    <img src="https://img.shields.io/badge/文档-简体中文-d93025?style=for-the-badge&logo=googletranslate&logoColor=white" alt="简体中文文档">
+  </a>
+  <br />
+  <sub><b>English</b> · <a href="./README.zh-CN.md">简体中文</a></sub>
 </div>
 
 ---
 
-## ⚙️ Engineering Focus
+## Engineering Focus
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  EMBEDDED SYSTEMS    │  FPGA / VHDL          │  REVERSE ENG.    │
-│  Arduino · ESP32     │  Digital Logic Design │  Binary Analysis │
-│  STM32 · AVR · MCU   │  Hardware Description │  Firmware RE     │
-├─────────────────────────────────────────────────────────────────┤
-│  IoT & PROTOCOLS     │  ELECTRICAL ENG.      │  SYSTEMS & INFRA │
-│  MQTT · I²C · SPI    │  PCB · Oscilloscope   │  Linux · Docker  │
-│  UART · CAN · RF     │  Soldering · EE Theory│  Proxmox · Nets  │
-└─────────────────────────────────────────────────────────────────┘
+```text
++--------------------------+--------------------------+--------------------------+
+| EMBEDDED & SILICON       | RF, DSP & VERIFICATION   | LINUX SYSTEMS & INFRA    |
++--------------------------+--------------------------+--------------------------+
+| RP2040 · ESP32 · STM32   | Verilog RTL · Tang Nano  | Rust · Go · C/C++ · eBPF |
+| Embassy no_std · OpenOCD | LoRa CSS · Sub-GHz · VNA | Arch Linux · K3s · Docker|
+| KiCad · JTAG/SWD Bringup | Lean 4 · SymbiYosys      | Prometheus · Tailscale   |
++--------------------------+--------------------------+--------------------------+
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## Flagship Public Projects
 
-**Low-Level & Hardware**
-
-![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Assembly](https://img.shields.io/badge/-Assembly-000000?style=flat-square&logoColor=white)
-![VHDL](https://img.shields.io/badge/-VHDL-6D4C9E?style=flat-square&logoColor=white)
-
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-
-**Systems & Tooling**
-
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-
-**Infrastructure**
-
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Arch](https://img.shields.io/badge/-Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Proxmox](https://img.shields.io/badge/-Proxmox-E57024?style=flat-square&logo=proxmox&logoColor=white)
-![Node-RED](https://img.shields.io/badge/-Node--RED-8F0000?style=flat-square&logo=node-red&logoColor=white)
-
-**Logic & Web**
-
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
----
-
-## 🔬 The Lab
-
-<table border="0">
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <img src="images/arch_setup.jpg" width="100%" alt="Arch Setup" />
-      <br/><b>Main Workstation</b>
-      <br/><sub>Arch Linux · Custom Rice · Neovim · Binary Analysis</sub>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <img src="images/soldering_setup.jpg" width="100%" alt="Soldering Setup" />
-      <br/><b>Hardware Lab</b>
-      <br/><sub>Soldering Station · Oscilloscope · MCU Prototyping · PCB</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 Engineering Roadmap
-
-| Project | Core Tech | Domain | Status |
+| Project | Domain | Core Stack | What It Does |
 | :--- | :--- | :--- | :--- |
-| **[Traffic Light](https://github.com/Ri4ards2006/Traffic-Light)** | `C` · `Arduino` | Embedded | ✅ Done |
-| **[WeatherStation 2.0](https://github.com/Ri4ards2006/Weather_Station2.0)** | `C++` · `IoT` | IoT / Sensors | 🔄 Active |
-| **Circuit Design** | `KiCad` · `EE` | Electrical Eng. | 📐 Planning |
-| **Go Networking Tool** | `Go` · `Binaries` | Systems / RE | 🔍 Researching |
-| **FPGA Project** | `VHDL` · `Xilinx` | Digital Logic | 💡 Planned |
-| **Firmware RE Lab** | `Ghidra` · `GDB` | Reverse Eng. | 💡 Planned |
+| **[LoRA-RF-Demod-Lab-](https://github.com/Ri4ards2006/LoRA-RF-Demod-Lab-)** | RF & FPGA DSP | `Verilog` `Rust` `Python` | Fixed-point LoRa CSS demodulator RTL cross-checked against a bit-exact Rust golden model. |
+| **[Ternary-trich-](https://github.com/Ri4ards2006/Ternary-trich-)** | Non-Binary Hardware | `Verilog` `Go` `Rust` | Balanced ternary (`{-1, 0, +1}`) computing lab covering T-ISA design, emulator, assembler, and FPGA prototypes. |
+| **[trich1-verified-adder](https://github.com/Ri4ards2006/trich1-verified-adder)** | Formal Verification | `Lean 4` `Verilog` `SymbiYosys` | Formally verified balanced ternary adder architecture combining Lean 4 proofs with RTL model checking. |
+| **[go-ebpf-usb-tap](https://github.com/Ri4ards2006/go-ebpf-usb-tap)** | Linux Kernel / Net | `Go` `eBPF` `Linux` | Passive USB-Ethernet (`libcomposite`) probe inspecting DNS and TLS SNI in-kernel on a Raspberry Pi Zero W. |
+| **[flux-lang](https://github.com/Ri4ards2006/flux-lang)** | Compilers & VM | `Go (Stdlib)` | Zero-dependency compiler and 16-register bytecode VM executing inside a deterministic 1 MB static RAM heap. |
+| **[homelab-fleet-probe](https://github.com/Ri4ards2006/homelab-fleet-probe)** | Infra & Observability | `Rust` `Prometheus` `K3s` | Zero-dependency concurrent Rust health probe and Prometheus exporter for homelab, RF nodes, and K3s services. |
+| **[zero-swd-bridge](https://github.com/Ri4ards2006/zero-swd-bridge)** | Embedded Tooling | `Rust` `OpenOCD` `JTAG/SWD` | Headless wireless JTAG/SWD supervisor and SVF flasher for Tang Nano 9K FPGA bring-up over Pi Zero W. |
 
 ---
 
-## 📊 Stats
+## Tech Stack
 
-<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+| Category | Tools & Languages |
+| :--- | :--- |
+| **Systems & Firmware** | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![eBPF](https://img.shields.io/badge/eBPF-F57C00?style=flat-square&logo=linux&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Hardware, FPGA & RF** | ![Verilog](https://img.shields.io/badge/Verilog-2B5B84?style=flat-square&logoColor=white) ![KiCad](https://img.shields.io/badge/KiCad-314652?style=flat-square&logo=kicad&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white) |
+| **Linux & Infrastructure** | ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white) ![K3s](https://img.shields.io/badge/K3s-FFC61C?style=flat-square&logo=k3s&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Tailscale](https://img.shields.io/badge/Tailscale-2B3137?style=flat-square&logo=tailscale&logoColor=white) |
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ri4ards2006&show_icons=true&theme=dark&bg_color=0d1117&border_color=00979D&icon_color=00979D&title_color=00979D" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ri4ards2006&layout=compact&theme=dark&bg_color=0d1117&border_color=00979D&title_color=00979D" width="49%" />
+---
+
+## The Lab
+
+| Workstation & Homelab | Hardware & RF Bench |
+| :--- | :--- |
+| **19" Rack & Self-Hosted Cluster**<br/>Arch Linux daily driver, K3s cluster, Cisco switching, Ugreen NAS, Gitea, Prometheus & Grafana. | **Electronics & RF Prototyping**<br/>Rigol DSO, SMD/THT rework & soldering station, Tang Nano 9K FPGA, RP2040/ESP32 targets, Sub-GHz/LoRa testbed. |
 
 ---
 
-## 📡 Connect
-
-[![Website](https://img.shields.io/badge/WEBSITE-00979D?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://yourdomain.dev)
-[![Telegram](https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Ri4ards2006)
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mr_ri4i)
-[![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
-[![X](https://img.shields.io/badge/X%20%2F%20TWITTER-000000?style=for-the-badge&logo=x&logoColor=white)](#)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Linktree](https://img.shields.io/badge/LINKTREE-1DE9B6?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/RichardZuikov)
-[![PayPal](https://img.shields.io/badge/SUPPORT-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/RichardZuikov)
-
----
+## GitHub Activity
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,30&height=100&section=footer" width="100%" />
-</div>        
-              
+  <img src="https://github-readme-stats.vercel.app/api?username=Ri4ards2006&show_icons=true&theme=dark&bg_color=0d1117&hide_border=true&icon_color=00979D&title_color=00979D" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ri4ards2006&layout=compact&theme=dark&bg_color=0d1117&hide_border=true&title_color=00979D" width="49%" alt="Top Languages" />
+  <br/><br/>
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Profile Contributions" />
+</div>

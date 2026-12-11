@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - master
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  docs-check:
+    name: Verify Docs, Language Switchers & Assets
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run profile docs & asset verification
+        run: python3 scripts/verify_profile.py
+
+  test-and-lint:
+    name: Unit Tests & Syntax Checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python bytecode syntax check
+        run: python3 -m py_compile scripts/verify_profile.py tests/test_verify_profile.py
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate workflow YAML files
+        run: |
+          python3 -m pip install --disable-pip-version-check --quiet pyyaml
+          python3 -c "
+          import glob, pathlib, yaml
+          for p in sorted(glob.glob('.github/workflows/*.yml')):
+              data = yaml.safe_load(pathlib.Path(p).read_text(encoding='utf-8'))
+              assert isinstance(data, dict) and 'jobs' in data, f'Invalid workflow: {p}'
+              print(f'OK: {p}')
+          "

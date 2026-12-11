@@ -47,10 +47,10 @@
 | **[LoRA-RF-Demod-Lab-](https://github.com/Ri4ards2006/LoRA-RF-Demod-Lab-)** | RF & FPGA DSP | `Verilog` `Rust` `Python` | Fixed-point LoRa CSS demodulator RTL cross-checked against a bit-exact Rust golden model. |
 | **[Ternary-trich-](https://github.com/Ri4ards2006/Ternary-trich-)** | Non-Binary Hardware | `Verilog` `Go` `Rust` | Balanced ternary (`{-1, 0, +1}`) computing lab covering T-ISA design, emulator, assembler, and FPGA prototypes. |
 | **[trich1-verified-adder](https://github.com/Ri4ards2006/trich1-verified-adder)** | Formal Verification | `Lean 4` `Verilog` `SymbiYosys` | Formally verified balanced ternary adder architecture combining Lean 4 proofs with RTL model checking. |
-| **[go-ebpf-usb-tap](https://github.com/Ri4ards2006/go-ebpf-usb-tap)** | Linux Kernel / Net | `Go` `eBPF` `Linux` | Passive USB-Ethernet (`libcomposite`) probe inspecting DNS and TLS SNI in-kernel on a Raspberry Pi Zero W. |
+| **[GO-CORE-LAB](https://github.com/Ri4ards2006/GO-CORE-LAB)** | Linux Systems / Net | `Go` `mmap` `AF_PACKET` | Bare-metal binary forensics, bytecode disassembly, raw-socket capture, and real-time hardware telemetry in pure Go. |
 | **[flux-lang](https://github.com/Ri4ards2006/flux-lang)** | Compilers & VM | `Go (Stdlib)` | Zero-dependency compiler and 16-register bytecode VM executing inside a deterministic 1 MB static RAM heap. |
-| **[homelab-fleet-probe](https://github.com/Ri4ards2006/homelab-fleet-probe)** | Infra & Observability | `Rust` `Prometheus` `K3s` | Zero-dependency concurrent Rust health probe and Prometheus exporter for homelab, RF nodes, and K3s services. |
-| **[zero-swd-bridge](https://github.com/Ri4ards2006/zero-swd-bridge)** | Embedded Tooling | `Rust` `OpenOCD` `JTAG/SWD` | Headless wireless JTAG/SWD supervisor and SVF flasher for Tang Nano 9K FPGA bring-up over Pi Zero W. |
+| **[full-stack-cluster](https://github.com/Ri4ards2006/full-stack-cluster)** | Infra & GitOps | `K3s` `ArgoCD` `Tailscale` | Production multi-node K3s cluster over Tailscale WireGuard mesh with ArgoCD GitOps, Longhorn HA storage, and CloudNativePG. |
+| **[Rainyguard](https://github.com/Ri4ards2006/Rainyguard)** | Embedded Hardware | `ESP32` `C++17` `FSM` | Autonomous, zero-cloud ESP32 multi-stage climate defense and storm protection station driven by a deterministic FSM. |
 
 ---
 

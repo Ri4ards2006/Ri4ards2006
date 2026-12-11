@@ -44,10 +44,10 @@ flowchart LR
 | **[LoRA-RF-Demod-Lab-](https://github.com/Ri4ards2006/LoRA-RF-Demod-Lab-)** | RF 与 FPGA DSP | `Verilog` `Rust` `Python` | 定点 LoRa CSS 解调器 Verilog RTL，与逐比特对齐的 Rust Golden Model 交叉验证。 |
 | **[Ternary-trich-](https://github.com/Ri4ards2006/Ternary-trich-)** | 非二进制计算硬件 | `Verilog` `Go` `Rust` | 平衡三进制（`{-1, 0, +1}`）计算实验仓库，涵盖 T-ISA 指令集、模拟器、汇编器与 FPGA 原型。 |
 | **[trich1-verified-adder](https://github.com/Ri4ards2006/trich1-verified-adder)** | 形式化验证 | `Lean 4` `Verilog` `SymbiYosys` | 结合 Lean 4 定理证明与 RTL 模型检测的形式化验证平衡三进制加法器架构。 |
-| **[go-ebpf-usb-tap](https://github.com/Ri4ards2006/go-ebpf-usb-tap)** | Linux 内核 / 网络 | `Go` `eBPF` `Linux` | 运行于 Raspberry Pi Zero W 的被动式 USB-Ethernet（`libcomposite`）探针，在内核态解析 DNS 与 TLS SNI。 |
+| **[GO-CORE-LAB](https://github.com/Ri4ards2006/GO-CORE-LAB)** | Linux 系统 / 网络 | `Go` `mmap` `AF_PACKET` | 纯 Go 实现的底层二进制取证、字节码反汇编、原始套接字抓包与实时硬件遥测框架。 |
 | **[flux-lang](https://github.com/Ri4ards2006/flux-lang)** | 编译器与虚拟机 | `Go (Stdlib)` | 零第三方依赖的编译器与 16 寄存器字节码虚拟机，运行在确定性 1 MB 静态 RAM 堆孤岛中。 |
-| **[homelab-fleet-probe](https://github.com/Ri4ards2006/homelab-fleet-probe)** | 基础设施与可观测性 | `Rust` `Prometheus` `K3s` | 零依赖并发 Rust 集群健康探测与 Prometheus Exporter，覆盖 Homelab、RF 节点与 K3s 服务。 |
-| **[zero-swd-bridge](https://github.com/Ri4ards2006/zero-swd-bridge)** | 嵌入式研发工具链 | `Rust` `OpenOCD` `JTAG/SWD` | 基于 Raspberry Pi Zero W 的无头无线 JTAG/SWD 守护进程与 SVF 烧录器，用于 Tang Nano 9K 调试。 |
+| **[full-stack-cluster](https://github.com/Ri4ards2006/full-stack-cluster)** | 基础设施与 GitOps | `K3s` `ArgoCD` `Tailscale` | 基于 Tailscale WireGuard 组网的生产级多节点 K3s 集群，集成 ArgoCD GitOps、Longhorn 高可用存储与 CloudNativePG。 |
+| **[Rainyguard](https://github.com/Ri4ards2006/Rainyguard)** | 嵌入式硬件 | `ESP32` `C++17` `FSM` | 零云端依赖的自主 ESP32 多级气候防御与防暴雨控制系统，基于确定性有限状态机驱动。 |
 
 ---
 
